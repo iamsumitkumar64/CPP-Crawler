@@ -1,0 +1,10 @@
+# Compiled binaries and object files
+crawler
+*.o
+*.out
+
+# Crawl runtime outputs
+logfile.txt
+keywordIndex.txt
+*.html
+crawl_data/
