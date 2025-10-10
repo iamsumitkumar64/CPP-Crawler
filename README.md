@@ -26,3 +26,14 @@ The project is organized into progressive modules (`Day_1` through `Day_5`) wire
 g++ main.cpp -o crawler
 ./crawler <url> <dir_name> <depth> <maxCount>
 ```
+
+## Execution on Windows
+
+### Using the Prebuilt Binary
+The repository includes a prebuilt 64-bit Windows console executable (`maanik_sir_Crawler.exe`):
+```cmd
+maanik_sir_Crawler.exe <url> <dir_name> <depth> <maxCount>
+```
+
+### Notes for Building/Running from Source on Windows
+The C++ source uses POSIX headers (`<unistd.h>`, `realpath()`) and `system()` calls (`mkdir -p`, `wget`, `touch`, `rm -rf`). To compile or run from source on Windows, use **WSL**, **MSYS2**, or **Git Bash/Cygwin** with `g++` and GNU/POSIX utilities (`wget`, `rm`, `touch`, `mkdir`) on `PATH`.
