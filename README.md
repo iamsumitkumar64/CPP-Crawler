@@ -37,3 +37,16 @@ maanik_sir_Crawler.exe <url> <dir_name> <depth> <maxCount>
 
 ### Notes for Building/Running from Source on Windows
 The C++ source uses POSIX headers (`<unistd.h>`, `realpath()`) and `system()` calls (`mkdir -p`, `wget`, `touch`, `rm -rf`). To compile or run from source on Windows, use **WSL**, **MSYS2**, or **Git Bash/Cygwin** with `g++` and GNU/POSIX utilities (`wget`, `rm`, `touch`, `mkdir`) on `PATH`.
+
+## CLI Usage & Interactive Menu
+
+Example invocation:
+```bash
+./crawler https://example.com ./crawl_data 2 5
+```
+
+Once started, the program presents an interactive menu:
+1. **Crawl Website** — Runs DFS crawl from the seed URL and updates `keywordIndex.txt`.
+2. **Delete Old Crawl Data** — Removes downloaded HTML files, `logfile.txt`, and `keywordIndex.txt`.
+3. **Search Keyword** — Looks up a keyword in `keywordIndex.txt` and prints matching URLs.
+4. **Exit** — Exits the application.
