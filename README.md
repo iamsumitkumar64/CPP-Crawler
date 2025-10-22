@@ -50,3 +50,8 @@ Once started, the program presents an interactive menu:
 2. **Delete Old Crawl Data** — Removes downloaded HTML files, `logfile.txt`, and `keywordIndex.txt`.
 3. **Search Keyword** — Looks up a keyword in `keywordIndex.txt` and prints matching URLs.
 4. **Exit** — Exits the application.
+
+## Output Files
+
+- **`logfile.txt`**: Maps each crawled URL to its downloaded local `.html` file path.
+- **`keywordIndex.txt`**: Stores extracted keywords mapped to the list of URLs where they appear.
