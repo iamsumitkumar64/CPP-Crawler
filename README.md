@@ -55,3 +55,16 @@ Once started, the program presents an interactive menu:
 
 - **`logfile.txt`**: Maps each crawled URL to its downloaded local `.html` file path.
 - **`keywordIndex.txt`**: Stores extracted keywords mapped to the list of URLs where they appear.
+
+## Repository Structure
+
+```text
+CPP-Crawler/
+├── main.cpp                        # Entry point & CLI menu
+├── Makefile                        # Linux build configuration
+├── maanik_sir_Crawler.exe          # Prebuilt Windows x86-64 binary
+├── Day_1/                          # WgetClass (page downloader)
+├── Day_2_3/                        # CrawlClass (recursive DFS & URL tracking)
+├── Day_4/                          # Keywords (HTML stripping & frequency index)
+└── Day_5/                          # SEO (high-level crawl/search wrapper)
+```
